@@ -28,3 +28,5 @@ a2wsgi
 pypdf
 python-dotenv
 httpx
+pillow
+rapidocr_onnxruntime
